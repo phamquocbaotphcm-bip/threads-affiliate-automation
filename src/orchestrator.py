@@ -57,12 +57,18 @@ def _threads_request(
     except urllib.error.HTTPError as exc:
         body = exc.read().decode("utf-8", errors="replace")
         if exc.code in (401, 403) or (
-            exc.code == 400 and ("OAuthException" in body or '"code":190' in body)
+            exc.code == 400 and ('"code":190' in body or '"code": 190' in body)
         ):
             raise RecoverableTaskError(
                 "TOKEN_EXPIRED",
                 f"Threads API auth error {exc.code}: {body}",
                 root_cause=f"Access token expired or unauthorized: {body[:200]}",
+            ) from exc
+        if '"code":24' in body or '"code": 24' in body or "4279009" in body:
+            raise RecoverableTaskError(
+                "MEDIA_NOT_READY",
+                f"Threads API media not indexed yet ({exc.code}): {body}",
+                root_cause=f"New media not indexed yet for reply: {body[:200]}",
             ) from exc
         if exc.code == 429:
             raise RecoverableTaskError(
@@ -90,6 +96,7 @@ def publish_threads_post(
     image_url: str = "",
     topic_tag: str = "",
     dry_run: bool = True,
+    reply_retry_delay: float = 5.0,
 ) -> Dict[str, Any]:
     """Publish a Threads post (IMAGE with TEXT fallback) and attach affiliate reply."""
     use_image = bool(image_url and image_url.startswith("https://"))
@@ -145,25 +152,48 @@ def publish_threads_post(
             "access_token": auth.access_token,
         },
     )
-    reply_container = _threads_request(
-        create_url,
-        data={
-            "media_type": "TEXT",
-            "text": reply_text,
-            "reply_to_id": published["id"],
-            "access_token": auth.access_token,
-        },
-    )
-    reply_published = _threads_request(
-        publish_url,
-        data={
-            "creation_id": reply_container["id"],
-            "access_token": auth.access_token,
-        },
-    )
+
+    # Once the main post is live, never raise on reply failure so SelfHealingExecutor
+    # cannot re-publish the main post. Retry only the reply with indexing delay.
+    reply_id = ""
+    last_reply_err = ""
+    for attempt in range(3):
+        if reply_retry_delay > 0:
+            time.sleep(reply_retry_delay * (attempt + 1))
+        try:
+            reply_container = _threads_request(
+                create_url,
+                data={
+                    "media_type": "TEXT",
+                    "text": reply_text,
+                    "reply_to_id": published["id"],
+                    "access_token": auth.access_token,
+                },
+            )
+            reply_published = _threads_request(
+                publish_url,
+                data={
+                    "creation_id": reply_container["id"],
+                    "access_token": auth.access_token,
+                },
+            )
+            reply_id = reply_published["id"]
+            break
+        except RecoverableTaskError as exc:
+            last_reply_err = str(exc)
+
+    if not reply_id:
+        return {
+            "media_id": published["id"],
+            "reply_id": "",
+            "media_type": media_type_used,
+            "status": "PUBLISHED_LIVE_REPLY_FAILED",
+            "reply_error": last_reply_err,
+        }
+
     return {
         "media_id": published["id"],
-        "reply_id": reply_published["id"],
+        "reply_id": reply_id,
         "media_type": media_type_used,
         "status": "PUBLISHED_LIVE",
     }

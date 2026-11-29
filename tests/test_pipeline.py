@@ -387,6 +387,41 @@ class TestPipeline(unittest.TestCase):
             self.assertTrue(is_already_replied(state_after, "https://www.threads.com/@u1/post/1?x=1", "u1", "2026-11-28"))
             self.assertTrue(is_already_replied(state_after, "https://www.threads.com/@u1/post/2", "u1", "2026-11-28"))
 
+    def test_reply_failure_never_duplicates_main_post(self) -> None:
+        from unittest.mock import patch
+        from src import orchestrator
+
+        calls = []
+
+        def fake_request(url: str, data=None, timeout: int = 25):
+            calls.append((url, data or {}))
+            if data and "reply_to_id" in data:
+                raise RecoverableTaskError("MEDIA_NOT_READY", "code 24: not indexed yet")
+            if url.endswith("/threads_publish"):
+                return {"id": "main_live_999"}
+            return {"id": "container_1"}
+
+        auth = ThreadsAuthConfig(
+            user_id="12345",
+            app_id="app",
+            app_secret="sec",
+            redirect_uri="https://localhost/cb",
+            access_token="tok",
+        )
+        with patch.object(orchestrator, "_threads_request", side_effect=fake_request):
+            res = orchestrator.publish_threads_post(
+                auth=auth,
+                text="Bai chinh",
+                reply_text="Link: https://s.shopee.vn/demo",
+                dry_run=False,
+                reply_retry_delay=0.0,
+            )
+
+        self.assertEqual(res["status"], "PUBLISHED_LIVE_REPLY_FAILED")
+        self.assertEqual(res["media_id"], "main_live_999")
+        main_publishes = [c for c in calls if c[0].endswith("/threads_publish")]
+        self.assertEqual(len(main_publishes), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
