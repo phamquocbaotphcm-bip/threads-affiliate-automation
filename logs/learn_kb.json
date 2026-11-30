@@ -493,5 +493,50 @@
     "auto_fix": "Retry succeeded",
     "prevention_rule": "Keep transient retry guard",
     "resolved": true
+  },
+  {
+    "timestamp": "2026-11-30T10:04:34.439290+00:00",
+    "error_type": "MEDIA_NOT_READY",
+    "context": "publish_BANK-007 (attempt 1/3)",
+    "root_cause": "New media not indexed yet for reply: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875007724676640 cannot ",
+    "auto_fix": "Log error and retry operation",
+    "prevention_rule": "Inspect root cause before re-enabling",
+    "resolved": false
+  },
+  {
+    "timestamp": "2026-11-30T10:05:22.778355+00:00",
+    "error_type": "MEDIA_NOT_READY",
+    "context": "publish_BANK-007 (recovered on attempt 2/3)",
+    "root_cause": "Resolved after auto-fix and retry",
+    "auto_fix": "Retry succeeded",
+    "prevention_rule": "Keep transient retry guard",
+    "resolved": true
+  },
+  {
+    "timestamp": "2026-11-30T10:05:24.856713+00:00",
+    "error_type": "MEDIA_NOT_READY",
+    "context": "publish_BANK-008 (attempt 1/3)",
+    "root_cause": "New media not indexed yet for reply: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875007859676640 cannot ",
+    "auto_fix": "Log error and retry operation",
+    "prevention_rule": "Inspect root cause before re-enabling",
+    "resolved": false
+  },
+  {
+    "timestamp": "2026-11-30T10:05:28.183038+00:00",
+    "error_type": "MEDIA_NOT_READY",
+    "context": "publish_BANK-008 (attempt 2/3)",
+    "root_cause": "New media not indexed yet for reply: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875007874676640 cannot ",
+    "auto_fix": "Log error and retry operation",
+    "prevention_rule": "Inspect root cause before re-enabling",
+    "resolved": false
+  },
+  {
+    "timestamp": "2026-11-30T10:05:34.067478+00:00",
+    "error_type": "MEDIA_NOT_READY",
+    "context": "publish_BANK-008 (attempt 3/3)",
+    "root_cause": "New media not indexed yet for reply: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875007970676640 cannot ",
+    "auto_fix": "Log error and retry operation",
+    "prevention_rule": "Inspect root cause before re-enabling",
+    "resolved": false
   }
 ]
