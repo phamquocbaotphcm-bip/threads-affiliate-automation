@@ -1,10 +1,10 @@
 {
   "agent": "Satellite_Watchdog_24_7",
-  "timestamp": "2026-12-02T05:44:05.350708+07:00",
+  "timestamp": "2026-12-03T04:39:32.530527+07:00",
   "status": "HEALTHY",
   "dry_run": false,
   "token_healthy": true,
-  "remaining_links": 105,
+  "remaining_links": 103,
   "missed_slots_detected": [],
   "recovered_posts": 0,
   "alerts": []
