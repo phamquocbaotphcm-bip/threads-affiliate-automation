@@ -1,8 +1,53 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-02T00:08:48.416010+00:00",
+  "timestamp": "2026-12-02T11:57:54.313162+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 0,
-  "results": []
+  "total_posts": 2,
+  "results": [
+    {
+      "post_id": "BANK-009",
+      "slot": "08:30",
+      "sku": "BANK-009",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18004867800029945",
+        "reply_id": "",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875575228676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"ATw7y2MKnlLjzMnKF5QEyxM\"}}"
+      },
+      "insights": {
+        "post_id": "BANK-009",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "top_comments": []
+      },
+      "ctr_above_target": false
+    },
+    {
+      "post_id": "BANK-010",
+      "slot": "12:30",
+      "sku": "BANK-010",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18648188698012443",
+        "reply_id": "",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875575540676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AGzxSGcy0T80pJsn8JlWVYk\"}}"
+      },
+      "insights": {
+        "post_id": "BANK-010",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "top_comments": []
+      },
+      "ctr_above_target": false
+    }
+  ]
 }
