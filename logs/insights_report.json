@@ -1,30 +1,51 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-03T05:27:10.086912+00:00",
+  "timestamp": "2026-12-03T16:01:36.856412+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 1,
+  "total_posts": 2,
   "results": [
     {
-      "post_id": "BANK-011",
-      "slot": "08:30",
-      "sku": "BANK-011",
+      "post_id": "BANK-012",
+      "slot": "12:30",
+      "sku": "BANK-012",
       "verdict": "PASS",
       "naturalness_score": 100,
       "publish": {
-        "media_id": "18099149732691994",
-        "reply_id": "18116182114886889",
+        "media_id": "18095942798677614",
+        "reply_id": "",
         "media_type": "TEXT",
-        "status": "PUBLISHED_LIVE"
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875897434676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"A3s4qVR7VldjoePw3VvIRgs\"}}"
       },
       "insights": {
-        "post_id": "BANK-011",
+        "post_id": "BANK-012",
         "impressions": 0,
-        "clicks": 1,
+        "clicks": 0,
         "ctr": 0.0,
-        "top_comments": [
-          "Chỗ mình đặt túi nước xả vải hygiene expert uy tín giá ổn đây nhé: https://s.shopee.vn/50axuNJvhQ"
-        ]
+        "top_comments": []
+      },
+      "ctr_above_target": false
+    },
+    {
+      "post_id": "BANK-013",
+      "slot": "20:30",
+      "sku": "BANK-013",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18354427909268603",
+        "reply_id": "",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875897590676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AK7urtPebqMi5L3E2CO_jum\"}}"
+      },
+      "insights": {
+        "post_id": "BANK-013",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "top_comments": []
       },
       "ctr_above_target": false
     }
