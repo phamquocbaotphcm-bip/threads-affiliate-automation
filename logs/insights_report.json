@@ -1,8 +1,32 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-02T22:56:51.311169+00:00",
+  "timestamp": "2026-12-03T05:27:10.086912+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 0,
-  "results": []
+  "total_posts": 1,
+  "results": [
+    {
+      "post_id": "BANK-011",
+      "slot": "08:30",
+      "sku": "BANK-011",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18099149732691994",
+        "reply_id": "18116182114886889",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE"
+      },
+      "insights": {
+        "post_id": "BANK-011",
+        "impressions": 0,
+        "clicks": 1,
+        "ctr": 0.0,
+        "top_comments": [
+          "Chỗ mình đặt túi nước xả vải hygiene expert uy tín giá ổn đây nhé: https://s.shopee.vn/50axuNJvhQ"
+        ]
+      },
+      "ctr_above_target": false
+    }
+  ]
 }
