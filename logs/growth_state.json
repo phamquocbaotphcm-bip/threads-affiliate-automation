@@ -1,6 +1,10 @@
 {
-  "published_viral_ids": [],
-  "viral_dates": {},
+  "published_viral_ids": [
+    "VIRAL-01"
+  ],
+  "viral_dates": {
+    "2026-12-03": "VIRAL-01"
+  },
   "replied_ids": [
     "18156645055553981"
   ]
