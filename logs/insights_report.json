@@ -1,25 +1,25 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-04T02:11:02.978716+00:00",
+  "timestamp": "2026-12-04T06:14:45.086028+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
   "total_posts": 1,
   "results": [
     {
-      "post_id": "BANK-014",
-      "slot": "08:30",
-      "sku": "BANK-014",
+      "post_id": "BANK-015",
+      "slot": "12:30",
+      "sku": "BANK-015",
       "verdict": "PASS",
       "naturalness_score": 100,
       "publish": {
-        "media_id": "18143541982548881",
+        "media_id": "18073791287522019",
         "reply_id": "",
         "media_type": "TEXT",
         "status": "PUBLISHED_LIVE_REPLY_FAILED",
-        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17875999059676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"ABeT1Eq55Mtz5r4jv-yzB4-\"}}"
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17876038296676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"A4SZCUWAezbC3F0hnke8gvd\"}}"
       },
       "insights": {
-        "post_id": "BANK-014",
+        "post_id": "BANK-015",
         "impressions": 0,
         "clicks": 0,
         "ctr": 0.0,
