@@ -1,8 +1,55 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-04T21:34:51.554562+00:00",
+  "timestamp": "2026-12-05T14:38:19.825788+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 0,
-  "results": []
+  "total_posts": 2,
+  "results": [
+    {
+      "post_id": "BANK-017",
+      "slot": "12:30",
+      "sku": "BANK-017",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "17915202759482610",
+        "reply_id": "18133007821647350",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE"
+      },
+      "insights": {
+        "post_id": "BANK-017",
+        "impressions": 0,
+        "clicks": 1,
+        "ctr": 0.0,
+        "top_comments": [
+          "Shop mình hay mua thùng 8 bịch khăn giấy pio giá mềm đây nhé: https://s.shopee.vn/4VehJUcckx"
+        ]
+      },
+      "ctr_above_target": false
+    },
+    {
+      "post_id": "BANK-018",
+      "slot": "20:30",
+      "sku": "BANK-018",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "17989108967896068",
+        "reply_id": "17895372492619384",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE"
+      },
+      "insights": {
+        "post_id": "BANK-018",
+        "impressions": 0,
+        "clicks": 1,
+        "ctr": 0.0,
+        "top_comments": [
+          "Xem giá hiện tại của bút bi nước deli viết gel ở link này nha: https://s.shopee.vn/4B1qusqGe9"
+        ]
+      },
+      "ctr_above_target": false
+    }
+  ]
 }
