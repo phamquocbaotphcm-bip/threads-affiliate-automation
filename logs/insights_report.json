@@ -1,51 +1,29 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-06T09:04:30.025080+00:00",
+  "timestamp": "2026-12-06T14:36:59.025775+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 2,
+  "total_posts": 1,
   "results": [
     {
-      "post_id": "BANK-019",
-      "slot": "08:30",
-      "sku": "BANK-019",
+      "post_id": "BANK-021",
+      "slot": "20:30",
+      "sku": "BANK-021",
       "verdict": "PASS",
       "naturalness_score": 100,
       "publish": {
-        "media_id": "18119780774047950",
-        "reply_id": "",
-        "media_type": "TEXT",
-        "status": "PUBLISHED_LIVE_REPLY_FAILED",
-        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17876630889676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"Ayy622bzhfo4yaPOB8T8mu6\"}}"
-      },
-      "insights": {
-        "post_id": "BANK-019",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "top_comments": []
-      },
-      "ctr_above_target": false
-    },
-    {
-      "post_id": "BANK-020",
-      "slot": "12:30",
-      "sku": "BANK-020",
-      "verdict": "PASS",
-      "naturalness_score": 100,
-      "publish": {
-        "media_id": "18377623675244321",
-        "reply_id": "18150760456579580",
+        "media_id": "18203868535389717",
+        "reply_id": "18016552932003358",
         "media_type": "TEXT",
         "status": "PUBLISHED_LIVE"
       },
       "insights": {
-        "post_id": "BANK-020",
+        "post_id": "BANK-021",
         "impressions": 0,
         "clicks": 1,
         "ctr": 0.0,
         "top_comments": [
-          "Link khăn giấy vệ sinh treo tường mình để dưới đây cho ai cần nha: https://s.shopee.vn/2qWTnUgSWY"
+          "Chỗ mình đặt khăn vải khô đa năng gumi uy tín giá ổn đây nhé: https://s.shopee.vn/9AQXL8W67U"
         ]
       },
       "ctr_above_target": false
