@@ -1,8 +1,31 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-07T17:25:06.420225+00:00",
+  "timestamp": "2026-12-08T03:08:04.307944+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 0,
-  "results": []
+  "total_posts": 1,
+  "results": [
+    {
+      "post_id": "BANK-024",
+      "slot": "08:30",
+      "sku": "BANK-024",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18133713241877526",
+        "reply_id": "",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17877123252676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"ATnD9O12ALXZ_H9y4G8KnCX\"}}"
+      },
+      "insights": {
+        "post_id": "BANK-024",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "top_comments": []
+      },
+      "ctr_above_target": false
+    }
+  ]
 }
