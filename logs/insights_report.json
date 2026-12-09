@@ -1,32 +1,8 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-08T17:00:19.459265+00:00",
+  "timestamp": "2026-12-09T00:15:00.003482+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 1,
-  "results": [
-    {
-      "post_id": "BANK-026",
-      "slot": "20:30",
-      "sku": "BANK-026",
-      "verdict": "PASS",
-      "naturalness_score": 100,
-      "publish": {
-        "media_id": "18041575268890607",
-        "reply_id": "18198366643395363",
-        "media_type": "TEXT",
-        "status": "PUBLISHED_LIVE"
-      },
-      "insights": {
-        "post_id": "BANK-026",
-        "impressions": 0,
-        "clicks": 1,
-        "ctr": 0.0,
-        "top_comments": [
-          "Để lại link kem đánh răng p/s ultra white ở đây cho bạn nào đang tìm mua: https://s.shopee.vn/80EZx20xEm"
-        ]
-      },
-      "ctr_above_target": false
-    }
-  ]
+  "total_posts": 0,
+  "results": []
 }
