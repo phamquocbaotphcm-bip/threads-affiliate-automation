@@ -1,52 +1,30 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-11T06:46:30.862459+00:00",
+  "timestamp": "2026-12-11T16:43:00.656313+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 2,
+  "total_posts": 1,
   "results": [
     {
-      "post_id": "BANK-032",
-      "slot": "08:30",
-      "sku": "BANK-032",
+      "post_id": "BANK-034",
+      "slot": "20:30",
+      "sku": "BANK-034",
       "verdict": "PASS",
       "naturalness_score": 100,
       "publish": {
-        "media_id": "17956033374051205",
-        "reply_id": "18449844532183956",
+        "media_id": "17998101657102897",
+        "reply_id": "17980689993165034",
         "media_type": "TEXT",
         "status": "PUBLISHED_LIVE"
       },
       "insights": {
-        "post_id": "BANK-032",
+        "post_id": "BANK-034",
         "impressions": 0,
         "clicks": 1,
         "ctr": 0.0,
         "top_comments": [
-          "Bạn nào hỏi kính cường lực iphone full màn thì xem chi tiết ở đây nha: https://s.shopee.vn/3B9KCJ6W27"
+          "Ai muốn tham khảo khăn giấy rút 1280 tờ treo giống mình thì vào đây xem nhé: https://s.shopee.vn/1W16DFbg5H"
         ]
-      },
-      "ctr_above_target": false
-    },
-    {
-      "post_id": "BANK-033",
-      "slot": "12:30",
-      "sku": "BANK-033",
-      "verdict": "PASS",
-      "naturalness_score": 100,
-      "publish": {
-        "media_id": "18118907651171660",
-        "reply_id": "",
-        "media_type": "TEXT",
-        "status": "PUBLISHED_LIVE_REPLY_FAILED",
-        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17878045011676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AK3-W5XbbF4GB41-fYXLeFw\"}}"
-      },
-      "insights": {
-        "post_id": "BANK-033",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "top_comments": []
       },
       "ctr_above_target": false
     }
