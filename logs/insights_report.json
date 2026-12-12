@@ -1,8 +1,75 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-11T22:15:04.986508+00:00",
+  "timestamp": "2026-12-12T15:46:46.929082+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 0,
-  "results": []
+  "total_posts": 3,
+  "results": [
+    {
+      "post_id": "BANK-035",
+      "slot": "08:30",
+      "sku": "BANK-035",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "17881478532572958",
+        "reply_id": "",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17878383135676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"A3BgmlEmRGLBSOP5Pb7AyPf\"}}"
+      },
+      "insights": {
+        "post_id": "BANK-035",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "top_comments": []
+      },
+      "ctr_above_target": false
+    },
+    {
+      "post_id": "BANK-036",
+      "slot": "12:30",
+      "sku": "BANK-036",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "17889631602512157",
+        "reply_id": "",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17878383447676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AO-Ux3uB74TQfQWlKJNiWU0\"}}"
+      },
+      "insights": {
+        "post_id": "BANK-036",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "top_comments": []
+      },
+      "ctr_above_target": false
+    },
+    {
+      "post_id": "BANK-037",
+      "slot": "20:30",
+      "sku": "BANK-037",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18044689310840085",
+        "reply_id": "",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE_REPLY_FAILED",
+        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17878383747676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"Ax5taTt-yW-CVU-kO8vIyWk\"}}"
+      },
+      "insights": {
+        "post_id": "BANK-037",
+        "impressions": 0,
+        "clicks": 0,
+        "ctr": 0.0,
+        "top_comments": []
+      },
+      "ctr_above_target": false
+    }
+  ]
 }
