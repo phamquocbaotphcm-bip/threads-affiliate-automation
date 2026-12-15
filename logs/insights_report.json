@@ -1,53 +1,8 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-15T10:58:04.637744+00:00",
+  "timestamp": "2026-12-15T20:32:50.724106+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 2,
-  "results": [
-    {
-      "post_id": "BANK-043",
-      "slot": "08:30",
-      "sku": "BANK-043",
-      "verdict": "PASS",
-      "naturalness_score": 100,
-      "publish": {
-        "media_id": "18099130601177263",
-        "reply_id": "",
-        "media_type": "TEXT",
-        "status": "PUBLISHED_LIVE_REPLY_FAILED",
-        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17879011194676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AduZgHDUYXkxZ-dsWJ7iAPf\"}}"
-      },
-      "insights": {
-        "post_id": "BANK-043",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "top_comments": []
-      },
-      "ctr_above_target": false
-    },
-    {
-      "post_id": "BANK-044",
-      "slot": "12:30",
-      "sku": "BANK-044",
-      "verdict": "PASS",
-      "naturalness_score": 100,
-      "publish": {
-        "media_id": "17982939105154135",
-        "reply_id": "",
-        "media_type": "TEXT",
-        "status": "PUBLISHED_LIVE_REPLY_FAILED",
-        "reply_error": "Threads API media not indexed yet (400): {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17879011332676640 cannot be found.\",\"error_user_title\":\"Media Not Found\",\"fbtrace_id\":\"AIrYRWhfs_i2kSVeh3bYCGp\"}}"
-      },
-      "insights": {
-        "post_id": "BANK-044",
-        "impressions": 0,
-        "clicks": 0,
-        "ctr": 0.0,
-        "top_comments": []
-      },
-      "ctr_above_target": false
-    }
-  ]
+  "total_posts": 0,
+  "results": []
 }
