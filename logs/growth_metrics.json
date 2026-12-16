@@ -211,6 +211,17 @@
       "elapsed_days": 19,
       "remaining_days": 71,
       "required_daily_pace": 140.8
+    },
+    {
+      "date": "2026-12-17",
+      "timestamp": "2026-12-17T02:59:46.525990+07:00",
+      "followers": 3,
+      "views": 18,
+      "likes": 0,
+      "replies": 1,
+      "elapsed_days": 20,
+      "remaining_days": 70,
+      "required_daily_pace": 142.8
     }
   ]
 }
