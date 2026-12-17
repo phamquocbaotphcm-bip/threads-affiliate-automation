@@ -871,5 +871,14 @@
     "auto_fix": "Retry succeeded",
     "prevention_rule": "Keep transient retry guard",
     "resolved": true
+  },
+  {
+    "timestamp": "2026-12-17T16:49:17.020281+00:00",
+    "error_type": "MEDIA_NOT_READY",
+    "context": "growth_engine_viral_post",
+    "root_cause": "New media not indexed yet for reply: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":4279009,\"is_transient\":false,\"error_user_msg\":\"The media with id 17879474769676640 cannot ",
+    "auto_fix": "Deferred to next growth cycle",
+    "prevention_rule": "Check Threads token health via Watchdog",
+    "resolved": false
   }
 ]
