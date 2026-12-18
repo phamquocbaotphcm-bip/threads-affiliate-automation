@@ -1,8 +1,55 @@
 {
   "channel": "@hoinghiendotienich",
-  "timestamp": "2026-12-17T18:34:59.481969+00:00",
+  "timestamp": "2026-12-18T06:53:35.152327+00:00",
   "dry_run": false,
   "target_ctr_threshold": 0.035,
-  "total_posts": 0,
-  "results": []
+  "total_posts": 2,
+  "results": [
+    {
+      "post_id": "BANK-050",
+      "slot": "08:30",
+      "sku": "BANK-050",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18033816194925662",
+        "reply_id": "18104502962271280",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE"
+      },
+      "insights": {
+        "post_id": "BANK-050",
+        "impressions": 0,
+        "clicks": 1,
+        "ctr": 0.0,
+        "top_comments": [
+          "Link khăn giấy rút treo tường bông mình để dưới đây cho ai cần nha: https://s.shopee.vn/qlPQIhjGm"
+        ]
+      },
+      "ctr_above_target": false
+    },
+    {
+      "post_id": "BANK-051",
+      "slot": "12:30",
+      "sku": "BANK-051",
+      "verdict": "PASS",
+      "naturalness_score": 100,
+      "publish": {
+        "media_id": "18159234439548486",
+        "reply_id": "18110203052550499",
+        "media_type": "TEXT",
+        "status": "PUBLISHED_LIVE"
+      },
+      "insights": {
+        "post_id": "BANK-051",
+        "impressions": 0,
+        "clicks": 1,
+        "ctr": 0.0,
+        "top_comments": [
+          "Chỗ mình đặt tẩy tế bào chết body dove uy tín giá ổn đây nhé: https://s.shopee.vn/50ayNxdHLO"
+        ]
+      },
+      "ctr_above_target": false
+    }
+  ]
 }
