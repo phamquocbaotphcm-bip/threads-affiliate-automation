@@ -2,10 +2,8 @@ name: Threads Affiliate 24/7 (@hoinghiendotienich)
 
 on:
   schedule:
-    # 3 khung gio vang Viet Nam (GMT+7 -> UTC) = 3 bai/ngay x 90 ngay = 270 bai
-    - cron: "30 1 * * *"   # 08:30 GMT+7
-    - cron: "30 5 * * *"   # 12:30 GMT+7
-    - cron: "30 13 * * *"  # 20:30 GMT+7
+    # 1 bai moi ngay luc 22:30 Viet Nam (GMT+7)
+    - cron: "30 15 * * *"  # 22:30 GMT+7
   workflow_dispatch:
     inputs:
       dry_run:
